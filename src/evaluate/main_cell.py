@@ -157,7 +157,6 @@ def train_and_eval_cell_level(
                 "logreg",
                 LogisticRegression(
                     solver="lbfgs",
-                    multi_class="multinomial",
                     C=C,
                     max_iter=max_iter,
                     class_weight=class_weight,

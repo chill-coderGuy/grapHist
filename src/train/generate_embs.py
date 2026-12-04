@@ -202,6 +202,7 @@ def generate_embeddings_cell(
             )
 
             # Save node embeddings and node labels for this patch
+            lbl_offset = 0
             for i, path in enumerate(batch.graph_path):
                 patch_name = os.path.splitext(os.path.basename(path))[0]
                 out_path = os.path.join(output_path, f"{patch_name}.npz")
@@ -209,11 +210,14 @@ def generate_embeddings_cell(
                 start = int(batch.ptr[i].item())
                 end = int(batch.ptr[i + 1].item())
                 emb_i = h[start : end - 1]  # remove the virtual node
+                n_cells = emb_i.size(0)
 
                 embedding = emb_i.detach().cpu().numpy()
-                labels = batch.labels[start : end - 1].detach().cpu().numpy()
+                labels = batch.labels[lbl_offset : lbl_offset + n_cells].detach().cpu().numpy()
+                lbl_offset += n_cells
+                assert embedding.shape[0] == labels.shape[0], f"Mismatch in {patch_name}"
                 np.savez(out_path, embedding=embedding, labels=labels)
-
+            assert lbl_offset == batch.labels.size(0), f"Batch label drift: {lbl_offset} vs {batch.labels.size(0)}"
 
 def main():
 
