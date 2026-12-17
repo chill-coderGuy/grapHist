@@ -1,0 +1,179 @@
+[
+    {
+        "num_train_cells": 29496,
+        "num_test_cells": 16734,
+        "accuracy": 0.7280387235568304,
+        "macro_f1": 0.5632276709529618,
+        "balanced_accuracy": 0.5739641100399059,
+        "auroc_macro_ovr": 0.9146143526395847,
+        "auprc_macro_ovr": 0.6157024467321873,
+        "classification_report": {
+            "0": {
+                "precision": 0.8551948051948052,
+                "recall": 0.7659203256760686,
+                "f1-score": 0.8080994017487345,
+                "support": 6878.0
+            },
+            "1": {
+                "precision": 0.5694282380396732,
+                "recall": 0.7082728592162555,
+                "f1-score": 0.6313065976714101,
+                "support": 2067.0
+            },
+            "2": {
+                "precision": 0.6489707475622969,
+                "recall": 0.6580609722603681,
+                "f1-score": 0.6534842492840583,
+                "support": 3641.0
+            },
+            "3": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 6.0
+            },
+            "4": {
+                "precision": 0.7094751509521597,
+                "recall": 0.7375663930468372,
+                "f1-score": 0.7232481060606061,
+                "support": 4142.0
+            },
+            "accuracy": 0.7280387235568304,
+            "macro avg": {
+                "precision": 0.556613788349787,
+                "recall": 0.5739641100399059,
+                "f1-score": 0.5632276709529618,
+                "support": 16734.0
+            },
+            "weighted avg": {
+                "precision": 0.7386510460903576,
+                "recall": 0.7280387235568304,
+                "f1-score": 0.7313283273312351,
+                "support": 16734.0
+            }
+        },
+        "test_fold": "./embs/pannuke_breast/fold_1",
+        "train_folds": [
+            "./embs/pannuke_breast/fold_2",
+            "./embs/pannuke_breast/fold_3"
+        ]
+    },
+    {
+        "num_train_cells": 31533,
+        "num_test_cells": 14697,
+        "accuracy": 0.7235490236102606,
+        "macro_f1": 0.5638579918594135,
+        "balanced_accuracy": 0.5757667275852701,
+        "auroc_macro_ovr": 0.9091924647571172,
+        "auprc_macro_ovr": 0.6201592271417534,
+        "classification_report": {
+            "0": {
+                "precision": 0.8455790784557908,
+                "recall": 0.749034749034749,
+                "f1-score": 0.7943843229014331,
+                "support": 5439.0
+            },
+            "1": {
+                "precision": 0.5546558704453441,
+                "recall": 0.735373054213634,
+                "f1-score": 0.6323563351027002,
+                "support": 1863.0
+            },
+            "2": {
+                "precision": 0.6503048780487805,
+                "recall": 0.6518948655256723,
+                "f1-score": 0.6510989010989011,
+                "support": 3272.0
+            },
+            "3": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 6.0
+            },
+            "4": {
+                "precision": 0.7403729716638411,
+                "recall": 0.7425309691522953,
+                "f1-score": 0.7414504001940335,
+                "support": 4117.0
+            },
+            "accuracy": 0.7235490236102606,
+            "macro avg": {
+                "precision": 0.5581825597227513,
+                "recall": 0.5757667275852701,
+                "f1-score": 0.5638579918594135,
+                "support": 14697.0
+            },
+            "weighted avg": {
+                "precision": 0.7354114159132045,
+                "recall": 0.7235490236102606,
+                "f1-score": 0.7267934331191171,
+                "support": 14697.0
+            }
+        },
+        "test_fold": "./embs/pannuke_breast/fold_2",
+        "train_folds": [
+            "./embs/pannuke_breast/fold_1",
+            "./embs/pannuke_breast/fold_3"
+        ]
+    },
+    {
+        "num_train_cells": 31431,
+        "num_test_cells": 14799,
+        "accuracy": 0.7297114669910129,
+        "macro_f1": 0.5650947406439817,
+        "balanced_accuracy": 0.5754772691962534,
+        "auroc_macro_ovr": 0.7402579009340615,
+        "auprc_macro_ovr": 0.6224039837953008,
+        "classification_report": {
+            "0": {
+                "precision": 0.8223770954982106,
+                "recall": 0.7734278122232063,
+                "f1-score": 0.7971517253971152,
+                "support": 5645.0
+            },
+            "1": {
+                "precision": 0.5490284681427926,
+                "recall": 0.7147058823529412,
+                "f1-score": 0.6210069000766675,
+                "support": 1700.0
+            },
+            "2": {
+                "precision": 0.6713792020106818,
+                "recall": 0.6452294685990339,
+                "f1-score": 0.658044649730562,
+                "support": 3312.0
+            },
+            "3": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+            },
+            "4": {
+                "precision": 0.7545922116091109,
+                "recall": 0.7440231828060855,
+                "f1-score": 0.7492704280155642,
+                "support": 4141.0
+            },
+            "accuracy": 0.7297114669910129,
+            "macro avg": {
+                "precision": 0.5594753954521592,
+                "recall": 0.5754772691962534,
+                "f1-score": 0.5650947406439817,
+                "support": 14799.0
+            },
+            "weighted avg": {
+                "precision": 0.7381607787865972,
+                "recall": 0.7297114669910129,
+                "f1-score": 0.7323336672962445,
+                "support": 14799.0
+            }
+        },
+        "test_fold": "./embs/pannuke_breast/fold_3",
+        "train_folds": [
+            "./embs/pannuke_breast/fold_1",
+            "./embs/pannuke_breast/fold_2"
+        ]
+    }
+]

@@ -1,0 +1,179 @@
+[
+    {
+        "num_train_cells": 108461,
+        "num_test_cells": 54702,
+        "accuracy": 0.6656429381009835,
+        "macro_f1": 0.5962759245786382,
+        "balanced_accuracy": 0.6914780088416796,
+        "auroc_macro_ovr": 0.8973260870962868,
+        "auprc_macro_ovr": 0.665462459080733,
+        "classification_report": {
+            "0": {
+                "precision": 0.8342016219990332,
+                "recall": 0.6847116910597778,
+                "f1-score": 0.7521003316950342,
+                "support": 22684.0
+            },
+            "1": {
+                "precision": 0.646007268441214,
+                "recall": 0.696347273689783,
+                "f1-score": 0.670233363905024,
+                "support": 9445.0
+            },
+            "2": {
+                "precision": 0.6509566028931405,
+                "recall": 0.6052498372984308,
+                "f1-score": 0.6272717053246899,
+                "support": 13829.0
+            },
+            "3": {
+                "precision": 0.22463496817671283,
+                "recall": 0.8042895442359249,
+                "f1-score": 0.35118525021949076,
+                "support": 746.0
+            },
+            "4": {
+                "precision": 0.5141232044731514,
+                "recall": 0.6667916979244811,
+                "f1-score": 0.5805889717489522,
+                "support": 7998.0
+            },
+            "accuracy": 0.6656429381009835,
+            "macro avg": {
+                "precision": 0.5739847331966504,
+                "recall": 0.6914780088416796,
+                "f1-score": 0.5962759245786382,
+                "support": 54702.0
+            },
+            "weighted avg": {
+                "precision": 0.7002702310865904,
+                "recall": 0.6656429381009835,
+                "f1-score": 0.6758632819988319,
+                "support": 54702.0
+            }
+        },
+        "test_fold": "./embs/pannuke/fold_1",
+        "train_folds": [
+            "./embs/pannuke/fold_2",
+            "./embs/pannuke/fold_3"
+        ]
+    },
+    {
+        "num_train_cells": 111931,
+        "num_test_cells": 51232,
+        "accuracy": 0.662788881948782,
+        "macro_f1": 0.595431854355529,
+        "balanced_accuracy": 0.6962004859041526,
+        "auroc_macro_ovr": 0.8964086391987841,
+        "auprc_macro_ovr": 0.6747904607342643,
+        "classification_report": {
+            "0": {
+                "precision": 0.8070511237342554,
+                "recall": 0.6791541099449236,
+                "f1-score": 0.7375994582698493,
+                "support": 19246.0
+            },
+            "1": {
+                "precision": 0.6522556390977443,
+                "recall": 0.7069483165344199,
+                "f1-score": 0.6785015951425337,
+                "support": 9326.0
+            },
+            "2": {
+                "precision": 0.6799614023801865,
+                "recall": 0.6039568602242696,
+                "f1-score": 0.6397094980519726,
+                "support": 14001.0
+            },
+            "3": {
+                "precision": 0.1988540613414223,
+                "recall": 0.8309859154929577,
+                "f1-score": 0.3209137884144683,
+                "support": 710.0
+            },
+            "4": {
+                "precision": 0.550761154855643,
+                "recall": 0.6599572273241917,
+                "f1-score": 0.6004349318988211,
+                "support": 7949.0
+            },
+            "accuracy": 0.662788881948782,
+            "macro avg": {
+                "precision": 0.5777766762818504,
+                "recall": 0.6962004859041526,
+                "f1-score": 0.595431854355529,
+                "support": 51232.0
+            },
+            "weighted avg": {
+                "precision": 0.6959472286039965,
+                "recall": 0.662788881948782,
+                "f1-score": 0.6730329441720889,
+                "support": 51232.0
+            }
+        },
+        "test_fold": "./embs/pannuke/fold_2",
+        "train_folds": [
+            "./embs/pannuke/fold_1",
+            "./embs/pannuke/fold_3"
+        ]
+    },
+    {
+        "num_train_cells": 105934,
+        "num_test_cells": 57229,
+        "accuracy": 0.6771916336123294,
+        "macro_f1": 0.5941812689626946,
+        "balanced_accuracy": 0.6734752546885562,
+        "auroc_macro_ovr": 0.8967271432752032,
+        "auprc_macro_ovr": 0.6539780730466308,
+        "classification_report": {
+            "0": {
+                "precision": 0.8194625863034148,
+                "recall": 0.7199180327868853,
+                "f1-score": 0.7664717689152631,
+                "support": 24400.0
+            },
+            "1": {
+                "precision": 0.6417852270512571,
+                "recall": 0.7006382978723404,
+                "f1-score": 0.6699216763299766,
+                "support": 9400.0
+            },
+            "2": {
+                "precision": 0.6773244561430672,
+                "recall": 0.5986725058163405,
+                "f1-score": 0.6355744433547638,
+                "support": 14614.0
+            },
+            "3": {
+                "precision": 0.20023696682464456,
+                "recall": 0.6860622462787551,
+                "f1-score": 0.30999694283093854,
+                "support": 739.0
+            },
+            "4": {
+                "precision": 0.5303511208093632,
+                "recall": 0.6620851906884596,
+                "f1-score": 0.5889415133825311,
+                "support": 8076.0
+            },
+            "accuracy": 0.6771916336123294,
+            "macro avg": {
+                "precision": 0.5738320714263494,
+                "recall": 0.6734752546885562,
+                "f1-score": 0.5941812689626946,
+                "support": 57229.0
+            },
+            "weighted avg": {
+                "precision": 0.7051875554753664,
+                "recall": 0.6771916336123294,
+                "f1-score": 0.6862401795776634,
+                "support": 57229.0
+            }
+        },
+        "test_fold": "./embs/pannuke/fold_3",
+        "train_folds": [
+            "./embs/pannuke/fold_1",
+            "./embs/pannuke/fold_2"
+        ]
+    }
+]

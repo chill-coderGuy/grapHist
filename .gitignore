@@ -1,0 +1,19 @@
+﻿
+# --- Local datasets, embeddings, checkpoints (NEVER commit) ---
+data/*
+!data/tcga/
+data/tcga/*
+!data/tcga/normalization.json
+embs/
+checkpoints/*.pt
+checkpoints/*.pth
+*.pt
+*.npz
+*.npy
+__pycache__/
+*.pyc
+.vscode/
+gate1_cosine_vs_gae.py
+checkpoints/
+phase0_probe.py
+results/phase0_probe.json
