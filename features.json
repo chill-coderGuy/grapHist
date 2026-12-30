@@ -1,0 +1,486 @@
+{
+  "verified": true,
+  "source": "Teammate's source-derived graphist_feature_order.csv; normalization statistics matched against local normalization.json",
+  "columns": [
+    {
+      "index": 0,
+      "name": "probability",
+      "group": "segmentation_probability"
+    },
+    {
+      "index": 1,
+      "name": "min_intensity_R",
+      "group": "intensity"
+    },
+    {
+      "index": 2,
+      "name": "min_intensity_G",
+      "group": "intensity"
+    },
+    {
+      "index": 3,
+      "name": "min_intensity_B",
+      "group": "intensity"
+    },
+    {
+      "index": 4,
+      "name": "max_intensity_R",
+      "group": "intensity"
+    },
+    {
+      "index": 5,
+      "name": "max_intensity_G",
+      "group": "intensity"
+    },
+    {
+      "index": 6,
+      "name": "max_intensity_B",
+      "group": "intensity"
+    },
+    {
+      "index": 7,
+      "name": "mean_intensity_R",
+      "group": "intensity"
+    },
+    {
+      "index": 8,
+      "name": "mean_intensity_G",
+      "group": "intensity"
+    },
+    {
+      "index": 9,
+      "name": "mean_intensity_B",
+      "group": "intensity"
+    },
+    {
+      "index": 10,
+      "name": "std_intensity_R",
+      "group": "intensity"
+    },
+    {
+      "index": 11,
+      "name": "std_intensity_G",
+      "group": "intensity"
+    },
+    {
+      "index": 12,
+      "name": "std_intensity_B",
+      "group": "intensity"
+    },
+    {
+      "index": 13,
+      "name": "skew_intensity_R",
+      "group": "intensity"
+    },
+    {
+      "index": 14,
+      "name": "skew_intensity_G",
+      "group": "intensity"
+    },
+    {
+      "index": 15,
+      "name": "skew_intensity_B",
+      "group": "intensity"
+    },
+    {
+      "index": 16,
+      "name": "kurtosis_intensity_R",
+      "group": "intensity"
+    },
+    {
+      "index": 17,
+      "name": "kurtosis_intensity_G",
+      "group": "intensity"
+    },
+    {
+      "index": 18,
+      "name": "kurtosis_intensity_B",
+      "group": "intensity"
+    },
+    {
+      "index": 19,
+      "name": "orientation",
+      "group": "morphology"
+    },
+    {
+      "index": 20,
+      "name": "axis_major_length",
+      "group": "morphology"
+    },
+    {
+      "index": 21,
+      "name": "axis_minor_length",
+      "group": "morphology"
+    },
+    {
+      "index": 22,
+      "name": "eccentricity",
+      "group": "morphology"
+    },
+    {
+      "index": 23,
+      "name": "area",
+      "group": "morphology"
+    },
+    {
+      "index": 24,
+      "name": "perimeter",
+      "group": "morphology"
+    },
+    {
+      "index": 25,
+      "name": "solidity",
+      "group": "morphology"
+    },
+    {
+      "index": 26,
+      "name": "extent",
+      "group": "morphology"
+    },
+    {
+      "index": 27,
+      "name": "circularity",
+      "group": "morphology"
+    },
+    {
+      "index": 28,
+      "name": "elongation",
+      "group": "morphology"
+    },
+    {
+      "index": 29,
+      "name": "FD_20_0",
+      "group": "morphology"
+    },
+    {
+      "index": 30,
+      "name": "FD_20_1",
+      "group": "morphology"
+    },
+    {
+      "index": 31,
+      "name": "FD_20_2",
+      "group": "morphology"
+    },
+    {
+      "index": 32,
+      "name": "FD_20_3",
+      "group": "morphology"
+    },
+    {
+      "index": 33,
+      "name": "FD_20_4",
+      "group": "morphology"
+    },
+    {
+      "index": 34,
+      "name": "FD_20_5",
+      "group": "morphology"
+    },
+    {
+      "index": 35,
+      "name": "FD_20_6",
+      "group": "morphology"
+    },
+    {
+      "index": 36,
+      "name": "FD_20_7",
+      "group": "morphology"
+    },
+    {
+      "index": 37,
+      "name": "FD_20_8",
+      "group": "morphology"
+    },
+    {
+      "index": 38,
+      "name": "FD_20_9",
+      "group": "morphology"
+    },
+    {
+      "index": 39,
+      "name": "FD_30_0",
+      "group": "morphology"
+    },
+    {
+      "index": 40,
+      "name": "FD_30_1",
+      "group": "morphology"
+    },
+    {
+      "index": 41,
+      "name": "FD_30_2",
+      "group": "morphology"
+    },
+    {
+      "index": 42,
+      "name": "FD_30_3",
+      "group": "morphology"
+    },
+    {
+      "index": 43,
+      "name": "FD_30_4",
+      "group": "morphology"
+    },
+    {
+      "index": 44,
+      "name": "FD_30_5",
+      "group": "morphology"
+    },
+    {
+      "index": 45,
+      "name": "FD_30_6",
+      "group": "morphology"
+    },
+    {
+      "index": 46,
+      "name": "FD_30_7",
+      "group": "morphology"
+    },
+    {
+      "index": 47,
+      "name": "FD_30_8",
+      "group": "morphology"
+    },
+    {
+      "index": 48,
+      "name": "FD_30_9",
+      "group": "morphology"
+    },
+    {
+      "index": 49,
+      "name": "FD_30_10",
+      "group": "morphology"
+    },
+    {
+      "index": 50,
+      "name": "FD_30_11",
+      "group": "morphology"
+    },
+    {
+      "index": 51,
+      "name": "FD_30_12",
+      "group": "morphology"
+    },
+    {
+      "index": 52,
+      "name": "FD_30_13",
+      "group": "morphology"
+    },
+    {
+      "index": 53,
+      "name": "FD_30_14",
+      "group": "morphology"
+    },
+    {
+      "index": 54,
+      "name": "mean_ASM",
+      "group": "texture"
+    },
+    {
+      "index": 55,
+      "name": "std_ASM",
+      "group": "texture"
+    },
+    {
+      "index": 56,
+      "name": "skew_ASM",
+      "group": "texture"
+    },
+    {
+      "index": 57,
+      "name": "kurtosis_ASM",
+      "group": "texture"
+    },
+    {
+      "index": 58,
+      "name": "min_ASM",
+      "group": "texture"
+    },
+    {
+      "index": 59,
+      "name": "max_ASM",
+      "group": "texture"
+    },
+    {
+      "index": 60,
+      "name": "mean_contrast",
+      "group": "texture"
+    },
+    {
+      "index": 61,
+      "name": "std_contrast",
+      "group": "texture"
+    },
+    {
+      "index": 62,
+      "name": "skew_contrast",
+      "group": "texture"
+    },
+    {
+      "index": 63,
+      "name": "kurtosis_contrast",
+      "group": "texture"
+    },
+    {
+      "index": 64,
+      "name": "min_contrast",
+      "group": "texture"
+    },
+    {
+      "index": 65,
+      "name": "max_contrast",
+      "group": "texture"
+    },
+    {
+      "index": 66,
+      "name": "mean_correlation",
+      "group": "texture"
+    },
+    {
+      "index": 67,
+      "name": "std_correlation",
+      "group": "texture"
+    },
+    {
+      "index": 68,
+      "name": "skew_correlation",
+      "group": "texture"
+    },
+    {
+      "index": 69,
+      "name": "kurtosis_correlation",
+      "group": "texture"
+    },
+    {
+      "index": 70,
+      "name": "min_correlation",
+      "group": "texture"
+    },
+    {
+      "index": 71,
+      "name": "max_correlation",
+      "group": "texture"
+    },
+    {
+      "index": 72,
+      "name": "mean_dissimilarity",
+      "group": "texture"
+    },
+    {
+      "index": 73,
+      "name": "std_dissimilarity",
+      "group": "texture"
+    },
+    {
+      "index": 74,
+      "name": "skew_dissimilarity",
+      "group": "texture"
+    },
+    {
+      "index": 75,
+      "name": "kurtosis_dissimilarity",
+      "group": "texture"
+    },
+    {
+      "index": 76,
+      "name": "min_dissimilarity",
+      "group": "texture"
+    },
+    {
+      "index": 77,
+      "name": "max_dissimilarity",
+      "group": "texture"
+    },
+    {
+      "index": 78,
+      "name": "mean_energy",
+      "group": "texture"
+    },
+    {
+      "index": 79,
+      "name": "std_energy",
+      "group": "texture"
+    },
+    {
+      "index": 80,
+      "name": "skew_energy",
+      "group": "texture"
+    },
+    {
+      "index": 81,
+      "name": "kurtosis_energy",
+      "group": "texture"
+    },
+    {
+      "index": 82,
+      "name": "min_energy",
+      "group": "texture"
+    },
+    {
+      "index": 83,
+      "name": "max_energy",
+      "group": "texture"
+    },
+    {
+      "index": 84,
+      "name": "mean_homogeneity",
+      "group": "texture"
+    },
+    {
+      "index": 85,
+      "name": "std_homogeneity",
+      "group": "texture"
+    },
+    {
+      "index": 86,
+      "name": "skew_homogeneity",
+      "group": "texture"
+    },
+    {
+      "index": 87,
+      "name": "kurtosis_homogeneity",
+      "group": "texture"
+    },
+    {
+      "index": 88,
+      "name": "min_homogeneity",
+      "group": "texture"
+    },
+    {
+      "index": 89,
+      "name": "max_homogeneity",
+      "group": "texture"
+    },
+    {
+      "index": 90,
+      "name": "mean_intensity_gray_scale",
+      "group": "intensity"
+    },
+    {
+      "index": 91,
+      "name": "std_intensity_gray_scale",
+      "group": "intensity"
+    },
+    {
+      "index": 92,
+      "name": "skew_intensity_gray_scale",
+      "group": "intensity"
+    },
+    {
+      "index": 93,
+      "name": "kurtosis_intensity_gray_scale",
+      "group": "intensity"
+    },
+    {
+      "index": 94,
+      "name": "min_intensity_gray_scale",
+      "group": "intensity"
+    },
+    {
+      "index": 95,
+      "name": "max_intensity_gray_scale",
+      "group": "intensity"
+    }
+  ]
+}
